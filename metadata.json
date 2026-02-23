@@ -1,0 +1,7 @@
+{
+  "name": "Family Wealth Vault",
+  "description": "A unified family portfolio tracker with OCR-powered screenshot parsing and real-time financial analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
